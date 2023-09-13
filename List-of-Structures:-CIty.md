@@ -2,7 +2,7 @@
 
 ### Houses:
 
-House 1:
+### House 1:
 
 mystructure:city.house1.11x11
 
@@ -10,7 +10,7 @@ mystructure:city.house1.11x11
 
 ***
 
-House 2:
+### House 2:
 
 mystructure:city.house2.16x10
 
@@ -18,7 +18,7 @@ mystructure:city.house2.16x10
 
 ***
 
-House 3:
+### House 3:
 
 mystructure:city.house3.15x9
 
@@ -26,14 +26,14 @@ mystructure:city.house3.15x9
 
 ***
 
-House 4:
+### House 4:
 
 mystructure:city.house4.15x9
 
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/3988831f-e57c-414a-b568-dcb8b85c0a47)
 
 ***
-House 5:
+### House 5:
 
 mystructure:city.house5.9x8
 
