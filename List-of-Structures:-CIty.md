@@ -38,8 +38,13 @@ mystructure:city.house5.9x8
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/fc3bdb43-88c0-4b77-959b-7c24c3ae7ca7)
 
 
+***
+***
+# Garden Structures:
 
+### Shed 
 
+mystructure:city.shed.7x7
 
-
+![image](https://github.com/DerAffeTommy/Structure/assets/103379971/cac1b83c-2359-4d4f-b3ca-ef522201d2cf)
 
