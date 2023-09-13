@@ -1,6 +1,6 @@
 # City Structures: 
 
-### Houses:
+## Houses:
 
 ### House 1:
 
