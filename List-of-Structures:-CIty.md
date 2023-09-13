@@ -19,7 +19,9 @@ mystructure:city.house2.16x10
 ***
 
 House 3:
+
 mystructure:city.house3.15x9
+
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/c0d89117-7729-4bed-906b-cf9f2142f16c)
 
 ***
