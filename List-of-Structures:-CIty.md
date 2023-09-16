@@ -3,6 +3,7 @@
 ### House 1:
 
 ID=mystructure:house1
+
 Size=11x11
 
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/4834f561-f695-4154-a905-b280ddd4f108)
@@ -13,6 +14,8 @@ Size=11x11
 
 ID=mystructure:house2
 
+Size=16x11
+
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/df4099c3-85b4-44bd-a1cf-d30a469c0e8b)
 
 ***
@@ -20,6 +23,8 @@ ID=mystructure:house2
 ### House 3:
 
 ID=mystructure:house3
+
+Size=15x9
 
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/c0d89117-7729-4bed-906b-cf9f2142f16c)
 
