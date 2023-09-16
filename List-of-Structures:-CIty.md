@@ -3,6 +3,7 @@
 ### House 1:
 
 ID=mystructure:house1
+Size=11x11
 
 ![image](https://github.com/DerAffeTommy/Structure/assets/103379971/4834f561-f695-4154-a905-b280ddd4f108)
 
